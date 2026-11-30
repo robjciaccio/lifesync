@@ -30,7 +30,6 @@ export const Colors = {
 export const Fonts = Platform.select({
   ios: {
     sans: "system-ui",
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: "ui-serif",
     /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: "ui-rounded",
