@@ -4,7 +4,7 @@ type UpdateTransactionTypeParams = {
   transactionId: string;
   transactionTypeId: string;
 };
-
+//comment
 export async function updateTransactionType({
   transactionId,
   transactionTypeId,
