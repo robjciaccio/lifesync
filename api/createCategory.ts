@@ -13,3 +13,4 @@ export const createCategory = async (name: string) => {
   }
   return response.json();
 };
+//create category
