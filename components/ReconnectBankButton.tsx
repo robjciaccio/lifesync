@@ -4,7 +4,7 @@ import {
   createPlaidLinkSession,
   LinkSuccess,
 } from "react-native-plaid-link-sdk";
-import { useQueryClient } from "@tanstack/react-query";
+// import { useQueryClient } from "@tanstack/react-query";
 
 import { ThemedText } from "@/components/themed-text";
 import { useReconnectPlaid } from "@/hooks/useReconnectPlaid";
