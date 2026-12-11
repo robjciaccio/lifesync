@@ -7,6 +7,6 @@ export async function resetDatabase() {
   if (!response.ok) {
     throw new Error("Failed to reset database");
   }
-
+  // release
   return response.json();
 }
