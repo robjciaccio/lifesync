@@ -13,7 +13,6 @@ type Props = {
 };
 
 export function ReconnectBankButton({ itemId }: Props) {
-  // const queryClient = useQueryClient();
   const reconnectPlaid = useReconnectPlaid();
 
   const [isOpening, setIsOpening] = useState(false);
