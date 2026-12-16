@@ -2,7 +2,7 @@ import { useState } from "react";
 import { ActivityIndicator, Alert, Pressable, StyleSheet } from "react-native";
 import {
   createPlaidLinkSession,
-  LinkSuccess,
+  // LinkSuccess,
 } from "react-native-plaid-link-sdk";
 
 import { ThemedText } from "@/components/themed-text";
